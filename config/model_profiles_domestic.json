@@ -1,0 +1,158 @@
+{
+  "phase0_completed_at": "2026-11-27T13:45:51",
+  "profiles": [
+    {
+      "profile_id": "deepseek_v4_pro_fast",
+      "platform": "deepseek",
+      "display_name": "DeepSeek-V4-Pro（快思考 / 关闭思考）",
+      "base_url": "https://api.deepseek.com/v1",
+      "model_id": "deepseek-v4-pro",
+      "mode": "fast",
+      "thinking_label": "thinking.type=disabled",
+      "extra_params": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "stream": false,
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "is_deterministic": false,
+      "repeats_k": 3,
+      "cot_delivery": "none",
+      "cot_field_name": null,
+      "cot_passback_accepted": false,
+      "cot_passback_visible": false,
+      "tier2_split_eligible": false,
+      "is_approx_fast_control": false,
+      "notes": "同一模型 ID 彻底关闭思考；temperature=0.0 可用但呈非确定性解码，需 k=3。"
+    },
+    {
+      "profile_id": "deepseek_v4_pro_slow",
+      "platform": "deepseek",
+      "display_name": "DeepSeek-V4-Pro（慢思考 / 开启思考）",
+      "base_url": "https://api.deepseek.com/v1",
+      "model_id": "deepseek-v4-pro",
+      "mode": "slow",
+      "thinking_label": "thinking.type=enabled",
+      "extra_params": {
+        "thinking": {
+          "type": "enabled"
+        }
+      },
+      "stream": false,
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "is_deterministic": false,
+      "repeats_k": 3,
+      "cot_delivery": "independent_field",
+      "cot_field_name": "reasoning_content",
+      "cot_passback_accepted": true,
+      "cot_passback_visible": false,
+      "tier2_split_eligible": false,
+      "is_approx_fast_control": false,
+      "notes": "独立 reasoning_content 字段输出；第 2 轮回传返回 HTTP 200 但服务端静默丢弃（校验码 7391 不可见），不可运行有效 Tier 2-Split。"
+    },
+    {
+      "profile_id": "qwen4_max_fast",
+      "platform": "qwen",
+      "display_name": "Qwen4-Max（快思考 / enable_thinking=false）",
+      "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+      "model_id": "qwen4-max",
+      "mode": "fast",
+      "thinking_label": "enable_thinking=false",
+      "extra_params": {
+        "enable_thinking": false
+      },
+      "stream": false,
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "is_deterministic": false,
+      "repeats_k": 3,
+      "cot_delivery": "none",
+      "cot_field_name": null,
+      "cot_passback_accepted": false,
+      "cot_passback_visible": false,
+      "tier2_split_eligible": false,
+      "is_approx_fast_control": false,
+      "notes": "同一模型 ID 彻底关闭思考（非流式可用）；temperature=0.0 可用但呈非确定性解码，需 k=3。"
+    },
+    {
+      "profile_id": "qwen4_max_slow",
+      "platform": "qwen",
+      "display_name": "Qwen4-Max（慢思考 / enable_thinking=true）",
+      "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+      "model_id": "qwen4-max",
+      "mode": "slow",
+      "thinking_label": "enable_thinking=true",
+      "extra_params": {
+        "enable_thinking": true
+      },
+      "stream": false,
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "is_deterministic": false,
+      "repeats_k": 3,
+      "cot_delivery": "independent_field",
+      "cot_field_name": "reasoning_content",
+      "cot_passback_accepted": true,
+      "cot_passback_visible": true,
+      "tier2_split_eligible": true,
+      "is_approx_fast_control": false,
+      "notes": "独立 reasoning_content 字段输出（非流式可用）；第 2 轮回传 HTTP 200 且校验码 7391 可见，支持 Tier 2-Split（注：模型将其识别为上一轮 assistant 上下文中的可见备注，而非隔离态隐藏草稿）。"
+    },
+    {
+      "profile_id": "minimax_m3_fast",
+      "platform": "minimax",
+      "display_name": "MiniMax-M3（快思考 / thinking.type=disabled）",
+      "base_url": "https://api.minimaxi.com/v1",
+      "model_id": "MiniMax-M3",
+      "mode": "fast",
+      "thinking_label": "thinking.type=disabled",
+      "extra_params": {
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "stream": false,
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "is_deterministic": false,
+      "repeats_k": 3,
+      "cot_delivery": "none",
+      "cot_field_name": null,
+      "cot_passback_accepted": false,
+      "cot_passback_visible": false,
+      "tier2_split_eligible": false,
+      "is_approx_fast_control": false,
+      "notes": "同一模型 ID 可通过 thinking.type=disabled 彻底关闭思考；temperature=0.0 可用但呈非确定性解码，需 k=3。"
+    },
+    {
+      "profile_id": "minimax_m3_slow",
+      "platform": "minimax",
+      "display_name": "MiniMax-M3（慢思考 / adaptive + reasoning_split）",
+      "base_url": "https://api.minimaxi.com/v1",
+      "model_id": "MiniMax-M3",
+      "mode": "slow",
+      "thinking_label": "thinking.type=adaptive + reasoning_split=true",
+      "extra_params": {
+        "thinking": {
+          "type": "adaptive"
+        },
+        "reasoning_split": true
+      },
+      "stream": false,
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "is_deterministic": false,
+      "repeats_k": 3,
+      "cot_delivery": "independent_field",
+      "cot_field_name": "reasoning_content",
+      "cot_passback_accepted": true,
+      "cot_passback_visible": true,
+      "tier2_split_eligible": true,
+      "is_approx_fast_control": false,
+      "notes": "必须传 reasoning_split=true 才能将思维链从 <think> 标签剥离至独立 reasoning_content；第 2 轮通过 reasoning_content 回传 HTTP 200 且校验码 7391 可见，支持 Tier 2-Split。"
+    }
+  ]
+}

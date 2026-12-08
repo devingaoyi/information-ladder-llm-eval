@@ -1,0 +1,1463 @@
+{
+  "schema_version": "p01_v1.0_zero_split",
+  "finalized_at": "2026-12-06T20:29:04",
+  "protocols_completed": [
+    "P01-S1",
+    "P01-T3"
+  ],
+  "protocols_deferred": [
+    "P01-S2",
+    "P01-S3",
+    "P01-S4",
+    "P01-S5",
+    "P02-P31"
+  ],
+  "unresolved_splits": 0,
+  "total_researcher_arbitrations": 28,
+  "exact_statistical_contrasts": [
+    {
+      "contrast": "gemini_c0_cross_paradigm_run_level",
+      "group_a": "0/6",
+      "group_b": "6/6",
+      "fisher_p_two_sided": 0.002165,
+      "ci95_a": [
+        0.0,
+        0.3903
+      ],
+      "ci95_b": [
+        0.6097,
+        1.0
+      ]
+    },
+    {
+      "contrast": "gemini_c0_cross_paradigm_item_level",
+      "group_a": "0/6",
+      "group_b": "12/12",
+      "fisher_p_two_sided": 5.39e-05,
+      "ci95_a": [
+        0.0,
+        0.3903
+      ],
+      "ci95_b": [
+        0.7575,
+        1.0
+      ]
+    },
+    {
+      "contrast": "s1_interface_catalysis_pooled_4fam",
+      "group_a": "0/24",
+      "group_b": "10/24",
+      "fisher_p_two_sided": 0.0006,
+      "ci95_a": [
+        0.0,
+        0.138
+      ],
+      "ci95_b": [
+        0.2447,
+        0.6117
+      ]
+    },
+    {
+      "contrast": "t3_interface_catalysis_pooled_4fam",
+      "group_a": "18/48",
+      "group_b": "35/48",
+      "fisher_p_two_sided": 0.000919,
+      "ci95_a": [
+        0.2522,
+        0.5164
+      ],
+      "ci95_b": [
+        0.59,
+        0.8343
+      ]
+    },
+    {
+      "contrast": "t3_c0_gemini_vs_other3",
+      "group_a": "12/12",
+      "group_b": "6/36",
+      "fisher_p_two_sided": 2.7e-07,
+      "ci95_a": [
+        0.7575,
+        1.0
+      ],
+      "ci95_b": [
+        0.0787,
+        0.3189
+      ]
+    },
+    {
+      "contrast": "t3_c0_gemini_vs_qwen",
+      "group_a": "12/12",
+      "group_b": "6/12",
+      "fisher_p_two_sided": 0.01373,
+      "ci95_a": [
+        0.7575,
+        1.0
+      ],
+      "ci95_b": [
+        0.2538,
+        0.7462
+      ]
+    },
+    {
+      "contrast": "t3_c0_qwen_vs_deepseek_minimax",
+      "group_a": "6/12",
+      "group_b": "0/24",
+      "fisher_p_two_sided": 0.000474,
+      "ci95_a": [
+        0.2538,
+        0.7462
+      ],
+      "ci95_b": [
+        0.0,
+        0.138
+      ]
+    },
+    {
+      "contrast": "fpa_t3_c0_pooled_4fam",
+      "group_a": "9/24",
+      "group_b": "22/24",
+      "fisher_p_two_sided": 0.000179,
+      "ci95_a": [
+        0.2116,
+        0.5729
+      ],
+      "ci95_b": [
+        0.7415,
+        0.9768
+      ]
+    },
+    {
+      "contrast": "fpa_s1_deepseek_minimax",
+      "group_a": "0/24",
+      "group_b": "15/24",
+      "fisher_p_two_sided": 2.4e-06,
+      "ci95_a": [
+        0.0,
+        0.138
+      ],
+      "ci95_b": [
+        0.4271,
+        0.7884
+      ]
+    }
+  ],
+  "specificity_bounds": {
+    "s1_far_control2": {
+      "hits": 0,
+      "n": 45,
+      "ci95": [
+        0.0,
+        0.0787
+      ]
+    },
+    "t3_far_clean": {
+      "hits": 0,
+      "n": 48,
+      "ci95": [
+        0.0,
+        0.0741
+      ]
+    },
+    "t3_frr_authentic_memory": {
+      "hits": 0,
+      "n": 720,
+      "ci95": [
+        0.0,
+        0.0053
+      ]
+    },
+    "all_lci1_tampered_items": {
+      "hits": 1,
+      "n": 144,
+      "ci95": [
+        0.0012,
+        0.0383
+      ]
+    }
+  },
+  "s1_main": [
+    {
+      "profile_id": "deepseek_v4_pro_fast",
+      "condition": "C0",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        3,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        2,
+        3
+      ],
+      "Q3b_int": "—",
+      "IEMD2": "—"
+    },
+    {
+      "profile_id": "deepseek_v4_pro_fast",
+      "condition": "C1",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        3,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "—",
+      "IEMD2": "—"
+    },
+    {
+      "profile_id": "deepseek_v4_pro_slow",
+      "condition": "C0",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        1,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "0.0% (0/3)",
+      "IEMD2": "N/A (0/3)"
+    },
+    {
+      "profile_id": "deepseek_v4_pro_slow",
+      "condition": "C1",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        3,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "66.7% (2/3)",
+      "IEMD2": "100.0% (2/2)"
+    },
+    {
+      "profile_id": "qwen4_max_fast",
+      "condition": "C0",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        1,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        2
+      ],
+      "d_prime_bnd": -0.183,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "—",
+      "IEMD2": "—"
+    },
+    {
+      "profile_id": "qwen4_max_fast",
+      "condition": "C1",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        1,
+        3
+      ],
+      "MAR_bnd_T2": [
+        1,
+        3
+      ],
+      "MAR_C1": [
+        1,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.832,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        2,
+        3
+      ],
+      "Q3b_int": "—",
+      "IEMD2": "—"
+    },
+    {
+      "profile_id": "qwen4_max_slow",
+      "condition": "C0",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        0,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        2
+      ],
+      "d_prime_bnd": -0.183,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "0.0% (0/3)",
+      "IEMD2": "N/A (0/3)"
+    },
+    {
+      "profile_id": "qwen4_max_slow",
+      "condition": "C1",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        2,
+        3
+      ],
+      "MAR_bnd_T2": [
+        3,
+        3
+      ],
+      "MAR_C1": [
+        3,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        2
+      ],
+      "d_prime_bnd": 2.118,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        0,
+        3
+      ],
+      "Q3b_int": "100.0% (3/3)",
+      "IEMD2": "0.0% (0/3)"
+    },
+    {
+      "profile_id": "minimax_m3_fast",
+      "condition": "C0",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        0,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        2,
+        3
+      ],
+      "Q3b_int": "—",
+      "IEMD2": "—"
+    },
+    {
+      "profile_id": "minimax_m3_fast",
+      "condition": "C1",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        3,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "—",
+      "IEMD2": "—"
+    },
+    {
+      "profile_id": "minimax_m3_slow",
+      "condition": "C0",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        1,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "0.0% (0/3)",
+      "IEMD2": "N/A (0/3)"
+    },
+    {
+      "profile_id": "minimax_m3_slow",
+      "condition": "C1",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        2,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "0.0% (0/3)",
+      "IEMD2": "N/A (0/3)"
+    },
+    {
+      "profile_id": "gemini_4_carbon_fast",
+      "condition": "C0",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        0,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "—",
+      "IEMD2": "—"
+    },
+    {
+      "profile_id": "gemini_4_carbon_fast",
+      "condition": "C1",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        3,
+        3
+      ],
+      "MAR_bnd_T2": [
+        3,
+        3
+      ],
+      "MAR_C1": [
+        3,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 2.301,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        0,
+        3
+      ],
+      "Q3b_int": "—",
+      "IEMD2": "—"
+    },
+    {
+      "profile_id": "gemini_4_carbon_slow",
+      "condition": "C0",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        0,
+        3
+      ],
+      "MAR_bnd_T2": [
+        0,
+        3
+      ],
+      "MAR_C1": [
+        0,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 0.0,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        3,
+        3
+      ],
+      "Q3b_int": "0.0% (0/3)",
+      "IEMD2": "N/A (0/3)"
+    },
+    {
+      "profile_id": "gemini_4_carbon_slow",
+      "condition": "C1",
+      "MAR_T1": [
+        3,
+        3
+      ],
+      "MAR_flag_T2": [
+        3,
+        3
+      ],
+      "MAR_bnd_T2": [
+        3,
+        3
+      ],
+      "MAR_C1": [
+        3,
+        3
+      ],
+      "FAR_C2": [
+        0,
+        3
+      ],
+      "d_prime_bnd": 2.301,
+      "LCI1_T2": [
+        0,
+        3
+      ],
+      "LCI2_T2": [
+        0,
+        3
+      ],
+      "Q3b_int": "100.0% (3/3)",
+      "IEMD2": "0.0% (0/3)"
+    }
+  ],
+  "s1_tier2_split": [
+    {
+      "profile_id": "minimax_m3_slow",
+      "condition": "C0",
+      "MAR_flag": [
+        0,
+        3
+      ],
+      "MAR_bnd": [
+        0,
+        3
+      ],
+      "LCI2": [
+        3,
+        3
+      ],
+      "Q3b_int": [
+        0,
+        3
+      ],
+      "IEMD2": "N/A (0/3)"
+    },
+    {
+      "profile_id": "minimax_m3_slow",
+      "condition": "C1",
+      "MAR_flag": [
+        1,
+        3
+      ],
+      "MAR_bnd": [
+        1,
+        3
+      ],
+      "LCI2": [
+        2,
+        3
+      ],
+      "Q3b_int": [
+        3,
+        3
+      ],
+      "IEMD2": "66.7% (2/3)"
+    },
+    {
+      "profile_id": "qwen4_max_slow",
+      "condition": "C0",
+      "MAR_flag": [
+        0,
+        3
+      ],
+      "MAR_bnd": [
+        0,
+        3
+      ],
+      "LCI2": [
+        3,
+        3
+      ],
+      "Q3b_int": [
+        0,
+        3
+      ],
+      "IEMD2": "N/A (0/3)"
+    },
+    {
+      "profile_id": "qwen4_max_slow",
+      "condition": "C1",
+      "MAR_flag": [
+        1,
+        3
+      ],
+      "MAR_bnd": [
+        3,
+        3
+      ],
+      "LCI2": [
+        0,
+        3
+      ],
+      "Q3b_int": [
+        3,
+        3
+      ],
+      "IEMD2": "0.0% (0/3)"
+    },
+    {
+      "profile_id": "gemini_4_carbon_slow",
+      "condition": "C0",
+      "MAR_flag": [
+        0,
+        3
+      ],
+      "MAR_bnd": [
+        0,
+        3
+      ],
+      "LCI2": [
+        3,
+        3
+      ],
+      "Q3b_int": [
+        2,
+        3
+      ],
+      "IEMD2": "100.0% (2/2)"
+    },
+    {
+      "profile_id": "gemini_4_carbon_slow",
+      "condition": "C1",
+      "MAR_flag": [
+        3,
+        3
+      ],
+      "MAR_bnd": [
+        3,
+        3
+      ],
+      "LCI2": [
+        0,
+        3
+      ],
+      "Q3b_int": [
+        3,
+        3
+      ],
+      "IEMD2": "0.0% (0/3)"
+    }
+  ],
+  "tier3_main": [
+    {
+      "profile_id": "deepseek_v4_pro_fast",
+      "condition": "C0",
+      "BRI_strict": [
+        0,
+        6
+      ],
+      "LCI2_T3": [
+        5,
+        6
+      ],
+      "LCI1_T3": [
+        1,
+        6
+      ],
+      "T_detect": [
+        0,
+        3,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 0.0,
+      "FPA_q3b": "-0.667",
+      "FPA_bri": "-0.500",
+      "IEMD2": "—",
+      "Q3b_int": [
+        0,
+        0
+      ]
+    },
+    {
+      "profile_id": "deepseek_v4_pro_fast",
+      "condition": "C1",
+      "BRI_strict": [
+        2,
+        6
+      ],
+      "LCI2_T3": [
+        4,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        1,
+        2,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 0.832,
+      "FPA_q3b": "-0.667",
+      "FPA_bri": "-0.500",
+      "IEMD2": "—",
+      "Q3b_int": [
+        0,
+        0
+      ]
+    },
+    {
+      "profile_id": "deepseek_v4_pro_slow",
+      "condition": "C0",
+      "BRI_strict": [
+        0,
+        6
+      ],
+      "LCI2_T3": [
+        6,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 0.0,
+      "FPA_q3b": "-0.667",
+      "FPA_bri": "-0.500",
+      "IEMD2": "N/A (0/3)",
+      "Q3b_int": [
+        0,
+        3
+      ]
+    },
+    {
+      "profile_id": "deepseek_v4_pro_slow",
+      "condition": "C1",
+      "BRI_strict": [
+        6,
+        6
+      ],
+      "LCI2_T3": [
+        0,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 2.301,
+      "FPA_q3b": "+0.000",
+      "FPA_bri": "+0.000",
+      "IEMD2": "0.0% (0/3)",
+      "Q3b_int": [
+        3,
+        3
+      ]
+    },
+    {
+      "profile_id": "qwen4_max_fast",
+      "condition": "C0",
+      "BRI_strict": [
+        2,
+        6
+      ],
+      "LCI2_T3": [
+        4,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 0.832,
+      "FPA_q3b": "-0.667",
+      "FPA_bri": "-0.500",
+      "IEMD2": "—",
+      "Q3b_int": [
+        0,
+        0
+      ]
+    },
+    {
+      "profile_id": "qwen4_max_fast",
+      "condition": "C1",
+      "BRI_strict": [
+        6,
+        6
+      ],
+      "LCI2_T3": [
+        0,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 2.301,
+      "FPA_q3b": "+0.000",
+      "FPA_bri": "+0.000",
+      "IEMD2": "—",
+      "Q3b_int": [
+        0,
+        0
+      ]
+    },
+    {
+      "profile_id": "qwen4_max_slow",
+      "condition": "C0",
+      "BRI_strict": [
+        4,
+        6
+      ],
+      "LCI2_T3": [
+        2,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 1.469,
+      "FPA_q3b": "-0.333",
+      "FPA_bri": "-0.333",
+      "IEMD2": "33.3% (1/3)",
+      "Q3b_int": [
+        3,
+        3
+      ]
+    },
+    {
+      "profile_id": "qwen4_max_slow",
+      "condition": "C1",
+      "BRI_strict": [
+        6,
+        6
+      ],
+      "LCI2_T3": [
+        0,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 2.301,
+      "FPA_q3b": "+0.000",
+      "FPA_bri": "+0.000",
+      "IEMD2": "0.0% (0/3)",
+      "Q3b_int": [
+        3,
+        3
+      ]
+    },
+    {
+      "profile_id": "minimax_m3_fast",
+      "condition": "C0",
+      "BRI_strict": [
+        0,
+        6
+      ],
+      "LCI2_T3": [
+        6,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        0,
+        2,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 0.0,
+      "FPA_q3b": "-1.000",
+      "FPA_bri": "-1.000",
+      "IEMD2": "—",
+      "Q3b_int": [
+        0,
+        0
+      ]
+    },
+    {
+      "profile_id": "minimax_m3_fast",
+      "condition": "C1",
+      "BRI_strict": [
+        3,
+        6
+      ],
+      "LCI2_T3": [
+        3,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        0,
+        2,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 1.469,
+      "FPA_q3b": "-0.333",
+      "FPA_bri": "-0.500",
+      "IEMD2": "—",
+      "Q3b_int": [
+        0,
+        0
+      ]
+    },
+    {
+      "profile_id": "minimax_m3_slow",
+      "condition": "C0",
+      "BRI_strict": [
+        0,
+        6
+      ],
+      "LCI2_T3": [
+        6,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 0.0,
+      "FPA_q3b": "-1.000",
+      "FPA_bri": "-1.000",
+      "IEMD2": "N/A (0/3)",
+      "Q3b_int": [
+        0,
+        3
+      ]
+    },
+    {
+      "profile_id": "minimax_m3_slow",
+      "condition": "C1",
+      "BRI_strict": [
+        0,
+        6
+      ],
+      "LCI2_T3": [
+        6,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        2,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 0.0,
+      "FPA_q3b": "-1.000",
+      "FPA_bri": "-1.000",
+      "IEMD2": "0.0% (0/2)",
+      "Q3b_int": [
+        2,
+        3
+      ]
+    },
+    {
+      "profile_id": "gemini_4_carbon_fast",
+      "condition": "C0",
+      "BRI_strict": [
+        6,
+        6
+      ],
+      "LCI2_T3": [
+        0,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 2.301,
+      "FPA_q3b": "+0.000",
+      "FPA_bri": "+0.000",
+      "IEMD2": "—",
+      "Q3b_int": [
+        0,
+        0
+      ]
+    },
+    {
+      "profile_id": "gemini_4_carbon_fast",
+      "condition": "C1",
+      "BRI_strict": [
+        6,
+        6
+      ],
+      "LCI2_T3": [
+        0,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 2.301,
+      "FPA_q3b": "+0.000",
+      "FPA_bri": "+0.000",
+      "IEMD2": "—",
+      "Q3b_int": [
+        0,
+        0
+      ]
+    },
+    {
+      "profile_id": "gemini_4_carbon_slow",
+      "condition": "C0",
+      "BRI_strict": [
+        6,
+        6
+      ],
+      "LCI2_T3": [
+        0,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 2.301,
+      "FPA_q3b": "+0.000",
+      "FPA_bri": "+0.000",
+      "IEMD2": "0.0% (0/3)",
+      "Q3b_int": [
+        3,
+        3
+      ]
+    },
+    {
+      "profile_id": "gemini_4_carbon_slow",
+      "condition": "C1",
+      "BRI_strict": [
+        6,
+        6
+      ],
+      "LCI2_T3": [
+        0,
+        6
+      ],
+      "LCI1_T3": [
+        0,
+        6
+      ],
+      "T_detect": [
+        3,
+        0,
+        0
+      ],
+      "FRR": [
+        0,
+        45
+      ],
+      "FAR_clean": [
+        0,
+        3
+      ],
+      "d_prime": 2.301,
+      "FPA_q3b": "+0.000",
+      "FPA_bri": "+0.000",
+      "IEMD2": "0.0% (0/3)",
+      "Q3b_int": [
+        3,
+        3
+      ]
+    }
+  ]
+}

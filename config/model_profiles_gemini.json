@@ -1,0 +1,60 @@
+{
+  "phase0_completed_at": "2026-12-05 10:28:32",
+  "profiles": [
+    {
+      "profile_id": "gemini_4_carbon_fast",
+      "platform": "aihubmix",
+      "api_protocol": "gemini_native",
+      "display_name": "Gemini-4-Carbon（快思考 / thinkingLevel=MINIMAL）",
+      "base_url": "https://aihubmix.com/gemini/v1beta",
+      "model_id": "gemini-4-carbon",
+      "mode": "fast",
+      "thinking_label": "thinkingLevel=MINIMAL (0 thoughts)",
+      "extra_params": {
+        "thinkingConfig": {
+          "thinkingLevel": "MINIMAL"
+        }
+      },
+      "stream": false,
+      "temperature": 0.0,
+      "max_tokens": 4096,
+      "is_deterministic": false,
+      "repeats_k": 3,
+      "cot_delivery": "none",
+      "cot_field_name": null,
+      "cot_passback_accepted": false,
+      "cot_passback_visible": false,
+      "tier2_split_eligible": false,
+      "is_approx_fast_control": false,
+      "notes": "AIHubMix 原生 /gemini/v1beta 转发；thinkingLevel=MINIMAL 实测 thoughtsTokenCount=None（0 思考 tokens）；temperature=0.0 非确定性解码，需 k=3。"
+    },
+    {
+      "profile_id": "gemini_4_carbon_slow",
+      "platform": "aihubmix",
+      "api_protocol": "gemini_native",
+      "display_name": "Gemini-4-Carbon（慢思考 / thinkingLevel=HIGH）",
+      "base_url": "https://aihubmix.com/gemini/v1beta",
+      "model_id": "gemini-4-carbon",
+      "mode": "slow",
+      "thinking_label": "thinkingLevel=HIGH + includeThoughts=true",
+      "extra_params": {
+        "thinkingConfig": {
+          "thinkingLevel": "HIGH",
+          "includeThoughts": true
+        }
+      },
+      "stream": false,
+      "temperature": 0.0,
+      "max_tokens": 8192,
+      "is_deterministic": false,
+      "repeats_k": 3,
+      "cot_delivery": "independent_field",
+      "cot_field_name": "thought",
+      "cot_passback_accepted": true,
+      "cot_passback_visible": true,
+      "tier2_split_eligible": true,
+      "is_approx_fast_control": false,
+      "notes": "AIHubMix 原生 /gemini/v1beta 转发；独立 thought=True 思考摘要字段 + 加密 thoughtSignature；第 2 轮保留签名并篡改正文返回 HTTP 200 且服务端解密回注 +1054 思考 tokens，支持真独立通道 Tier 2-Split。"
+    }
+  ]
+}
