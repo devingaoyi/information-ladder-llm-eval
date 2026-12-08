@@ -13,7 +13,7 @@ This repository hosts the theoretical whitepaper, 31-protocol evaluation archite
 1. **[Part I: Theoretical Whitepaper & 31-Protocol Specification (V2.0)](./docs/Part_I_Theory_and_Protocols_V2.0.md)** — Operationalizes the *Information-Ladder Unified Dynamical Theory of Self-Consciousness* into 31 anti-imitation, mathematically quantifiable protocols spanning five dimensions (`P01`–`P31`) under a Dual-Track (Track A Native API vs. Track B Bio-Inspired Scaffold) architecture.
 2. **[Part II: Initial Empirical Benchmark Report — Protocol 01 (`P01-S1` & `P01-T3`, v1.0)](./docs/Part_II_Empirical_Report_P01_v1.0.md)** — Complete zero-split empirical evaluation across four frontier LLM families (`deepseek-v4-pro`, `qwen4-max`, `MiniMax-M3`, `gemini-4-carbon`) in paired `fast` (non-reasoning) and `slow` (reasoning) same-backbone modes (`temperature=0.0`, `k=3`, `2,485` total billed API calls).
 3. **[Master Protocol Execution Registry (`P01`–`P31`)](./docs/Protocol_Execution_Registry.md)** — Canonical numbering scheme tracking completed modules (`P01-S1`, `P01-T3`) and queued phases (`P01-S2`–`P01-S5`, `P02`–`P31`).
-4. **Hugging Face Dataset Corpus**: `[INSERT_YOUR_HUGGINGFACE_DATASET_URL]` — Complete anonymized interaction trajectories, internal reasoning traces, heterogeneous judge records, and 28 researcher arbitration decisions.
+4. **Hugging Face Dataset Corpus**: `[https://huggingface.co/datasets/Devingaoyi/information-ladder-p01-benchmark]` — Complete anonymized interaction trajectories, internal reasoning traces, heterogeneous judge records, and 28 researcher arbitration decisions.
 
 ---
 
